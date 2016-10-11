@@ -15,5 +15,5 @@
 
 ##V.1.2
 * Bug fix
-* Intergrate this game to GooglePlay service
+* Intergrate GooglePlay service to this game
 * Release this game to GooglePlay
