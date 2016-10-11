@@ -1,1 +1,1 @@
-Welcome to the jam-2016-remake wiki!
+Welcome to KiKi - The Sacrifice (jam-2016-remake) wiki!
