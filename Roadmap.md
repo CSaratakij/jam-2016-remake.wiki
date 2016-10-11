@@ -6,10 +6,12 @@
 ##V.1.1
 * Acheivement
 * Bug fix
+* Improve game flow
 * Improve performance
 * Multiple account support
-* More character
+* More characters
 * More effects
+* More items
 * More masks
 * Original Sound
 
