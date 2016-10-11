@@ -7,7 +7,7 @@
 * Acheivement
 * Bug fix
 * Improve performance
-* Multiple Account
+* Multiple account support
 * More character
 * More effects
 * More masks
